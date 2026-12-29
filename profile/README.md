@@ -4,10 +4,6 @@
 
 **TopoAILab** builds AI-assisted tools that turn network diagrams into repeatable lab experiments.
 
-### Can A still reach B if a link fails?
-
-Choose a link on the highlighted route and ask AI to predict how traffic would flow without it. Disable that link in the lab, then use packet captures to check the prediction hop by hop. Does the reply take the same path back?
-
 ### Follow the packet
 
 From CCNA fundamentals to production network design.
