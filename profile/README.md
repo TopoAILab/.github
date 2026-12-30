@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/56b89098-8444-40b2-8a62-901b2579f4d8
 </tr>
 <tr>
 <td colspan="3" align="center">
-© 2026 <strong>JZDL, Tiger, and PPG</strong>. <sub>All rights reserved.</sub>&emsp;<picture>
+© 2026 <strong>JZDL and Tiger</strong>. <sub>All rights reserved.</sub>&emsp;<picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TopoAILab/.github/main/arrive-dark.svg">
 <img src="https://raw.githubusercontent.com/TopoAILab/.github/main/arrive-light.svg" width="262" align="middle" alt="The path leaves the second video, passes a firewall and a router, and arrives at A2.">
 </picture>
