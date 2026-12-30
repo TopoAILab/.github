@@ -1,27 +1,44 @@
-<img src="https://raw.githubusercontent.com/TopoAILab/.github/main/topoailab.png" width="26%" align="left" alt="TopoAILab — From Topology Diagrams to Verifiable Networks, Powered by AI. A highlighted path connects A to B through three switches."> **TopoAILab** uses AI to turn network diagrams into repeatable lab experiments.<br>**Follow the packet** · From CCNA fundamentals to production network design.
-
-<details>
-<summary><strong>Coming soon</strong> · Linux application package   <sub>Environment and terms</sub></summary>
-
-Both demos run on EVE-NG 6.2.0-4 hosted on **Ubuntu 22.04.5 LTS (x86_64)** with Linux kernel `6.7.5-eveng-6-ksm+`.
-
-Our software is free only for personal learning and non-profit teaching and research. Business use requires separate permission.
-
-<sub>© 2026 JZDL and Tiger. All rights reserved.</sub>
-
-</details>
-
 <table>
 <tr>
-<td width="50%">
+<td colspan="3" align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TopoAILab/.github/main/packet-dark.svg">
+<img src="https://raw.githubusercontent.com/TopoAILab/.github/main/packet-light.svg" width="508" align="middle" alt="Follow the packet, simple to complex. A path leaves A1, crosses three switches and enters the first video, simple: CCNA fundamentals. The second video is complex: production network design.">
+</picture> &emsp;&emsp;&emsp;<strong>Coming soon</strong>&emsp;&emsp;&emsp;
+</td>
+</tr>
+<tr>
+<td width="45.5%">
 
 https://github.com/user-attachments/assets/57690698-e04e-4f8d-84bf-6f187ffd8eef
 
 </td>
-<td width="50%">
+<td width="9%">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TopoAILab/.github/main/next-dark.svg">
+<img src="https://raw.githubusercontent.com/TopoAILab/.github/main/next-light.svg" width="100%" alt="The path continues from the first video to the second.">
+</picture>
+</td>
+<td width="45.5%">
 
 https://github.com/user-attachments/assets/56b89098-8444-40b2-8a62-901b2579f4d8
 
 </td>
 </tr>
+<tr>
+<td colspan="3" align="center">
+© 2026 <strong>JZDL, Tiger, and PPG</strong>. <sub>All rights reserved.</sub>&emsp;<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TopoAILab/.github/main/arrive-dark.svg">
+<img src="https://raw.githubusercontent.com/TopoAILab/.github/main/arrive-light.svg" width="262" align="middle" alt="The path leaves the second video, passes a firewall and a router, and arrives at A2.">
+</picture>
+</td>
+</tr>
 </table>
+
+<details>
+<summary><strong>Environment and terms</strong></summary>
+<br>
+
+Our software is free only for personal learning and non-profit teaching and research. Business use requires separate permission.
+
+</details>
