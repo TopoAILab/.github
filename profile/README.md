@@ -1,10 +1,14 @@
 <table>
 <tr>
 <td colspan="3" align="center">
-<picture>
+<details><summary><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TopoAILab/.github/main/packet-dark.svg">
 <img src="https://raw.githubusercontent.com/TopoAILab/.github/main/packet-light.svg" width="508" align="middle" alt="Follow the packet, simple to complex. A path leaves A1, crosses three switches and enters the first video, simple: CCNA fundamentals. The second video is complex: production network design.">
-</picture>&emsp;&emsp;<a href="https://github.com/user-attachments/assets/8957d586-9fdf-4eef-9b22-2e993dbf6e5f"><img src="https://github.com/user-attachments/assets/b260beb6-9b49-43d2-a1ef-49b58e49899e" width="246" align="middle" alt="Watch the TopoAILab demo · 49 seconds"></a>
+</picture>&emsp;&emsp;<picture><img src="https://github.com/user-attachments/assets/b260beb6-9b49-43d2-a1ef-49b58e49899e" width="246" align="middle" alt="Watch the TopoAILab demo · 49 seconds"></picture></summary>
+
+https://github.com/user-attachments/assets/8957d586-9fdf-4eef-9b22-2e993dbf6e5f
+
+</details>
 </td>
 </tr>
 <tr>
